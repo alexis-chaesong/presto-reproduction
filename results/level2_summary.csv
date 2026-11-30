@@ -1,0 +1,7 @@
+source,method,run,success_diffusion_only,success_opt8,collision_rate_diffusion_only,penetration_m_diffusion_only
+authors,TrajOpt (no seed),,0.0,0.6889,0.3289,1.8869
+authors,MPD,,0.1278,0.3556,0.3317,0.4718
+authors,PRESTO (authors),,0.5111,0.9833,0.1631,0.0271
+authors,SceneDiffuser,,0.0056,0.0444,0.4406,0.4689
+mine,"PRESTO (mine, RTX 4060)",1,0.3389,0.9833,0.1674,0.0494
+mine,"PRESTO (mine, RTX 4060)",2,0.3444,,0.1692,0.0518

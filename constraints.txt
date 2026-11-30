@@ -1,0 +1,4 @@
+torch==2.1.2+cu121
+triton==2.1.0
+numpy<2
+setuptools<70
